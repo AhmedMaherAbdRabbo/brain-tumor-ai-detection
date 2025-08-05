@@ -1,0 +1,22 @@
+# Brain Tumor Detection & Segmentation - Project Dependencies
+
+# PyTorch ecosystem for ResNet-18 classification
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# TensorFlow/Keras for U-Net segmentation
+tensorflow>=2.8.0
+keras>=2.8.0
+
+# Flask web framework
+Flask>=2.0.0
+Flask-CORS>=4.0.0
+Werkzeug>=2.0.0
+
+# OpenCV for medical image processing
+opencv-python>=4.5.0
+opencv-contrib-python>=4.5.0
+
+# PIL/Pillow for image handling
+Pillow>=8.0.0
